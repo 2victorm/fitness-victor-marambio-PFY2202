@@ -2,6 +2,7 @@
   "name": "fitness-victor-marambio-pfy2202",
   "version": "1.0.0",
   "private": true,
+  "homepage": ".",
   "dependencies": {
     "@apollo/client": "^3.14.1",
     "graphql": "^16.9.0",
@@ -16,6 +17,7 @@
     "@testing-library/react": "^16.1.0",
     "@testing-library/user-event": "^14.5.2",
     "cypress": "^13.17.0",
+    "gh-pages": "^6.2.0",
     "msw": "~2.10.5"
   },
   "scripts": {
@@ -25,7 +27,9 @@
     "coverage": "react-scripts test --env=./jest.env.js --coverage --watchAll=false",
     "lint": "eslint src cypress --max-warnings=0",
     "cy:open": "cypress open",
-    "cy:run": "cypress run"
+    "cy:run": "cypress run",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [

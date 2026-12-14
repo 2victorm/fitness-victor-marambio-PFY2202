@@ -4,6 +4,8 @@ Aplicación web en React para revisar entrenamientos, ver su detalle y armar un 
 
 Desarrollo Frontend II (PFY2202) – Semana 8 – Víctor Marambio
 
+**Sitio publicado:** https://2victorm.github.io/fitness-victor-marambio-PFY2202/
+
 ## Funcionalidades
 
 - Listado de entrenamientos con título, duración y categoría, con filtro por categoría (API REST mock).
@@ -25,6 +27,12 @@ npm start
 ```
 
 La aplicación queda en http://localhost:3000.
+
+## Publicación en GitHub Pages
+
+```bash
+npm run deploy
+```
 
 ## Linting
 

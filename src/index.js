@@ -9,7 +9,11 @@ import './index.css';
 // Se inicia el backend mock y después se muestra la aplicación
 async function iniciar() {
   const { worker } = await import('./mocks/browser');
-  await worker.start({ onUnhandledRequest: 'bypass' });
+  await worker.start({
+    onUnhandledRequest: 'bypass',
+    // Ruta relativa para que también funcione en GitHub Pages
+    serviceWorker: { url: `${process.env.PUBLIC_URL}/mockServiceWorker.js` },
+  });
 
   const root = ReactDOM.createRoot(document.getElementById('root'));
   root.render(
