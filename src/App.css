@@ -1,0 +1,166 @@
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  padding: 16px 24px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.marca {
+  font-weight: 800;
+  font-size: 1.7rem;
+  letter-spacing: -1px;
+}
+
+.marca-fit {
+  color: #fdb813;
+  font-size: 2.4rem;
+  margin-left: 4px;
+}
+
+.barra nav {
+  display: flex;
+  gap: 16px;
+}
+
+.barra a {
+  color: #111;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.barra a.active {
+  border-bottom: 3px solid #fdb813;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.contenido {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.filtro {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.tarjeta {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.etiqueta {
+  background: #111;
+  color: #fdb813;
+  border-radius: 20px;
+  padding: 2px 10px;
+  font-size: 0.8rem;
+}
+
+.boton,
+button {
+  display: inline-block;
+  background: #fdb813;
+  color: #111;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+button:disabled {
+  background: #ddd;
+  color: #555;
+  cursor: default;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 16px;
+  background: #fff;
+}
+
+.tabla thead {
+  background: #111;
+  color: #fff;
+}
+
+.tabla th,
+.tabla td {
+  border-bottom: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.plan {
+  list-style: none;
+  padding: 0;
+}
+
+.plan li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+
+.hecho {
+  text-decoration: line-through;
+  color: #6b6b80;
+}
+
+.contenido a:not(.boton) {
+  color: #111;
+}
+
+.error {
+  color: #b00020;
+}
+
+.pie {
+  padding: 16px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 4px solid #fdb813;
+}
+
+@media (max-width: 800px) {
+  .grilla {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .grilla {
+    grid-template-columns: 1fr;
+  }
+}
